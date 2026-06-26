@@ -1,0 +1,63 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "cc50973a-58a9-11ef-9cb0-87e03f65eba2",
+  "appTemplate": {
+    "mobileAppSettings": {
+      "object": {
+        "mobileOfflineModeEnabled": false,
+        "mobileOfflineModeDelaySync": false,
+        "displaySetting": {
+          "object": {
+            "landscapeMode": false,
+            "tabletMode": false
+          }
+        }
+      }
+    },
+    "appMaxWidth": "1560px",
+    "inAppRetoolPillAppearance": "HIDE_MENU",
+    "experimentalFeatures": {
+      "object": {
+        "sourceControlTemplateDehydration": false
+      }
+    },
+    "pageCodeFolders": {
+      "object": {
+        "queryStats": {
+          "array": []
+        },
+        "query_stats": {
+          "array": []
+        },
+        "queryGAStats": {
+          "array": []
+        },
+        "csvdata": {
+          "array": []
+        },
+        "query_process": {
+          "array": []
+        },
+        "activeOnly": {
+          "array": []
+        },
+        "activeOnly1": {
+          "array": []
+        },
+        "queueTable": {
+          "array": []
+        }
+      }
+    },
+    "notificationsSettings": {
+      "object": {
+        "globalQueryShowFailureToast": true,
+        "globalQueryShowSuccessToast": false,
+        "globalQueryToastDuration": 4.5
+      }
+    },
+    "isFetching": true,
+    "version": "3.334.0"
+  }
+}
